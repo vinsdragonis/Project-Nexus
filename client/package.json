@@ -5,7 +5,7 @@
   "dependencies": {
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
-    "@testing-library/user-event": "^14.6.14",
+    "@testing-library/user-event": "^14.6.15",
     "axios": "^1.22.0",
     "dotenv": "^18.0.10",
     "http-proxy-middleware": "^4.2.2",
